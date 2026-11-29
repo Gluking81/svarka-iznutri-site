@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /go/
-Sitemap: https://ipbelova.tech/sitemap.xml
+Sitemap: https://svarka.xn--80aabeocvqexh4c0b.xn--p1ai/sitemap.xml
